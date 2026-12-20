@@ -1,0 +1,24 @@
+Proprietary License / 专有许可声明
+
+Copyright (c) 2026 文星是德灵 Wenxing 工作室
+All rights reserved. / 保留所有权利。
+
+Wenxing Local AI 为专有软件，仅以二进制形式发布。源代码不公开、不提供、
+不授权。本仓库仅用于发布说明与版本分发，不含任何源代码。
+
+未经版权所有者事先书面许可，任何单位或个人不得：
+  1. 复制、修改、改编或翻译本软件及其任何部分；
+  2. 反编译、反汇编、反向工程或以其他方式试图获取源代码；
+  3. 出租、出售、再许可、再分发，或用于制作衍生作品；
+  4. 移除或更改本软件中的版权、商标及其他权属声明。
+
+本声明仅授予为个人使用而运行已发布二进制安装包的权利，不授予任何源代码权利。
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+第三方组件（llama.cpp 推理内核、Qwen 模型及各开源依赖）遵循其各自上游许可。
